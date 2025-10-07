@@ -22,7 +22,7 @@ public class ScenesMusicals : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit(Collider other)
+    /*private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player") && gameObject.CompareTag("Rock"))
         {
@@ -32,5 +32,5 @@ public class ScenesMusicals : MonoBehaviour
                 musicSource.Stop();
             }
         }
-    }
+    }*/
 }

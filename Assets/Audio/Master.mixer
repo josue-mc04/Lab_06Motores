@@ -29,7 +29,7 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: -8175539008330867551}
-  m_UserColorIndex: 0
+  m_UserColorIndex: 2
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
@@ -48,7 +48,15 @@ AudioMixerController:
   m_SuspendThreshold: -80
   m_EnableSuspend: 1
   m_UpdateMode: 0
-  m_ExposedParameters: []
+  m_ExposedParameters:
+  - guid: d73532ca50d41504b8048374f0365ef9
+    name: MasterVolume
+  - guid: c747a1fcf698d8842ba53131e731ee2b
+    name: MusicVolume
+  - guid: a43206ff240aca942a6a398012f9ff43
+    name: SFXVolume
+  - guid: b31b0f7e92a266b4cbea460172f82d22
+    name: SystemVolume
   m_AudioMixerGroupViews:
   - guids:
     - 8d91d03eff69374468fcafcb1134573a
@@ -76,7 +84,7 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 24400004}
-  m_UserColorIndex: 0
+  m_UserColorIndex: 1
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
@@ -103,7 +111,11 @@ AudioMixerSnapshotController:
   m_Name: Snapshot
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 78c740f98fc692445adc6e0a89035cb8
-  m_FloatValues: {}
+  m_FloatValues:
+    d73532ca50d41504b8048374f0365ef9: -0.048478052
+    c747a1fcf698d8842ba53131e731ee2b: -0.15291877
+    b31b0f7e92a266b4cbea460172f82d22: -0.114179164
+    a43206ff240aca942a6a398012f9ff43: -0.114179164
   m_TransitionOverrides: {}
 --- !u!244 &698965975078652233
 AudioMixerEffectController:
@@ -148,7 +160,7 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 698965975078652233}
-  m_UserColorIndex: 0
+  m_UserColorIndex: 3
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
@@ -167,7 +179,7 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 4463488702372275640}
-  m_UserColorIndex: 0
+  m_UserColorIndex: 4
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
