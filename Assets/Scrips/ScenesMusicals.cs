@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class ScenesMusicals : MonoBehaviour
 {
+    public AudioClip music;
     public AudioSource musicSource;
 
     void Start()
@@ -12,25 +13,27 @@ public class ScenesMusicals : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player") && gameObject.CompareTag("Rock"))
+        if (other.CompareTag("Player"))
         {
-            Debug.Log("Player entró en Rock");
+            Debug.Log("Player entro ");
             if (musicSource != null && !musicSource.isPlaying)
             {
+                musicSource.Pause();
+                musicSource.clip = music;
                 musicSource.Play();
             }
         }
     }
 
-    /*private void OnTriggerExit(Collider other)
+    private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player") && gameObject.CompareTag("Rock"))
+        if (other.CompareTag("Player") )
         {
-            Debug.Log("Player salió de Rock");
+            Debug.Log("Player salio ");
             if (musicSource != null)
             {
                 musicSource.Stop();
             }
         }
-    }*/
+    }
 }

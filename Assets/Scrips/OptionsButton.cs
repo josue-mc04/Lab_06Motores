@@ -12,7 +12,7 @@ public class OptionsButton : MonoBehaviour
         {
             Time.timeScale = 0;
             optionsPanel.SetActive(true);
-            channelHolder.SetActive(true); 
+            channelHolder.SetActive(true);
         }
         else
         {
@@ -21,4 +21,5 @@ public class OptionsButton : MonoBehaviour
             channelHolder.SetActive(false);
         }
     }
+
 }
